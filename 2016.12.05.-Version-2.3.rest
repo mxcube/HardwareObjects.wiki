@@ -109,7 +109,16 @@ MCA
             calib (bool): use calibration, defaults to False
         Return:
             numpy.array. x - channels or energy (if calib=True), y - data.
-* 
+
+* set_calibration(self, fname=None, calib_cf=[0,1,0]): 
+  Set the energy calibration. Give a filename or a list of calibration factors.
+        Kwargs:
+            - fname (str): optional filename with the calibration factors
+            - calib_cf (list): optional list of calibration factors
+        Return:
+            list. Calibration factors.
+        Raises:
+            IOError, ValueError
 * ***self.emit("stateChanged", self.state)***
 
 
