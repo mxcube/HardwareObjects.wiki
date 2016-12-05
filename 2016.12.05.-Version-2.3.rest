@@ -1,8 +1,11 @@
-# Version 2.3
+===========
+Version 2.3
+===========
 
 
-
-## HardwareObject, Equipment
+-------------------------
+HardwareObject, Equipment
+-------------------------
 * update_value(self): Re-emits all available signals. Method called from bricks to ensure gui update
 * isReady(self) -> is_ready(self)
 * isConnected(self) -> is_connected(self)
@@ -82,9 +85,9 @@
 * set_slits_gap(self, hor_gap=None, ver_gap=None)
 
 
-=======
+-------
 **MCA**
-=======
+-------
 
 * read_raw_data(self, chmin, chmax):
   Read the raw data from chmin to chmax
