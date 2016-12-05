@@ -101,7 +101,14 @@ MCA
      Return:
          list: Raw data for the predefined ROI channels.
 
-* 
+* read_data(self, chmin, chmax, calib):
+  Read the data
+        Keyword Args:
+            - chmin (float): channel number or energy [keV]
+            - chmax (float): channel number or energy [keV]
+            calib (bool): use calibration, defaults to False
+        Return:
+            numpy.array. x - channels or energy (if calib=True), y - data.
 * 
 * ***self.emit("stateChanged", self.state)***
 
