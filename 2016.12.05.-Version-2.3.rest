@@ -90,6 +90,7 @@
  Read the raw data from chmin to chmax
      Keyword Args:
          chmin (int): channel number, defaults to 0
+
          chmax (int): channel number, defaults to 4095
      Return:
          list: Raw data.
