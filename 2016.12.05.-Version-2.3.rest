@@ -92,12 +92,12 @@
         chmin (int): channel number, defaults to 0
         chmax (int): channel number, defaults to 4095
      Returns:
-        (list): Raw data.
+        list: Raw data.
 
 * read_roi_data(self):
   Read the data for the currently used predefined ROI
-    Returns:
-        (list): Raw data for the predefined ROI channels.
+     Returns:
+        list: Raw data for the predefined ROI channels.
 
 * 
 * 
