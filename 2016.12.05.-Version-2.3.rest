@@ -83,12 +83,12 @@
 
 ## MCA
 * read_raw_data(self, chmin, chmax):
-  @Read the raw data from chmin to chmax
+  Read the raw data from chmin to chmax
         Keyword Args:
             chmin (int): channel number, defaults to 0
             chmax (int): channel number, defaults to 4095
         Returns:
-            (list): Raw data.@
+            (list): Raw data.
 
 * read_roi_data(self):
   Read the data for the currently used predefined ROI
