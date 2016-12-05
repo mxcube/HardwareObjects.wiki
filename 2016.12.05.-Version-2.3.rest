@@ -82,7 +82,7 @@
 * set_slits_gap(self, hor_gap=None, ver_gap=None)
 
 
-h1. MCA
+***MCA***
 
 * read_raw_data(self, chmin, chmax):
   Read the raw data from chmin to chmax
