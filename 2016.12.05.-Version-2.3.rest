@@ -86,14 +86,16 @@
 **MCA**
 =======
 
-* read_raw_data(self, chmin, chmax) - Read the raw data from chmin to chmax
+* read_raw_data(self, chmin, chmax)
+- Read the raw data from chmin to chmax
      Keyword Args:
         chmin (int): channel number, defaults to 0
         chmax (int): channel number, defaults to 4095
      Return:
         list: Raw data.
 
-* read_roi_data(self): - Read the data for the currently used predefined ROI
+* read_roi_data(self)
+- Read the data for the currently used predefined ROI
      Return:
         list: Raw data for the predefined ROI channels.
 
