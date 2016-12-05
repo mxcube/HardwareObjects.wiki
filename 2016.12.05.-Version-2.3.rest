@@ -84,7 +84,7 @@
 
 =======
 **MCA**
-========
+=======
 
 * read_raw_data(self, chmin, chmax):
   Read the raw data from chmin to chmax
