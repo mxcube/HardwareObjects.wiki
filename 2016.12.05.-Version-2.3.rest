@@ -89,7 +89,7 @@
 * read_raw_data(self, chmin, chmax)
   Read the raw data from chmin to chmax
      Keyword Args:
-         chmin (int): channel number, defaults to 0
+         chmin (int): channel number, defaults to 0\n
          chmax (int): channel number, defaults to 4095
      Return:
          list: Raw data.
