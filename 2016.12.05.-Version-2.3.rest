@@ -126,17 +126,17 @@ MCA
 * set_roi(self, emin, emax, **kwargs):
   Configure a ROI
         Args:
-            emin (float): energy [keV] or channel number
-            emax (float): energy [keV] or channel number
+           - emin (float): energy [keV] or channel number
+           - emax (float): energy [keV] or channel number
 
         Keyword Args:
-            - element (str): element name as in periodic table
-            - atomic_nb (int): element atomic number
-            - channel (int): output connector channel number (1-8)
+           - element (str): element name as in periodic table
+           - atomic_nb (int): element atomic number
+           - channel (int): output connector channel number (1-8)
         Return:
-            None
+           None
         Raises:
-            KeyError
+           KeyError
 * ***self.emit("stateChanged", self.state)***
 
 
