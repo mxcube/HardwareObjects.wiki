@@ -108,7 +108,7 @@ Methods called from queue_entry:
 * set_helical(self, bool): sets helical dc
 * set_helical_pos(self, motor_pos)
 * setMeshScanParameters(self, num_lines, num_images_per_line, mesh_range): mesh_range is list with two floats describing horizontal and vertical size of the grid. **Should be changed to set_mesh_parameters**
-* collect(self,owner, dc_parameters_list)
+* collect(self,owner, dc_parameters_list) -> **maybe change to start_collect ?**
 * stopCollect(self, owner)-> **stop_collect exists, but should be changed in queue_entry**
 * prepare_interleave(self, data_model, interleave_parameters)
 
