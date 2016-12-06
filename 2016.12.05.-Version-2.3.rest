@@ -234,7 +234,13 @@ MCA
         Return:
             None
 * def stop_acq (self):
-  top the running acquisition
+  Stop the running acquisition
+        Return:
+            None
+* def clear_spectrum (self):
+        Return:
+            None
+  Clear the acquired spectrum
 * ***self.emit("stateChanged", self.state)***
 
 
