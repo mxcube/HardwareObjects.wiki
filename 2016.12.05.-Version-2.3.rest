@@ -12,9 +12,10 @@ HardwareObject, Equipment
 * getState(self) -> get_state(self)
 * ***self.emit("stateChanged", self.state)***
 
-## Energy
+------
+Energy
+------
 
-### Methods
 * get_current_energy(self): returns float
 * get_current_wavelength(self): returns float
 * get_energy_limits(self): returns (float, float), or (None, None)
@@ -69,6 +70,7 @@ HardwareObject, Equipment
 * ***self.emit('positionChanged', self.position)***
 
 ## Slits
+
 * get_step_size(self): returns float
 * get_hor_gap_limits(self): returns (float, float)
 * get_ver_gap_limits(self): returns (float, float)
@@ -79,6 +81,7 @@ HardwareObject, Equipment
 * ***self.emit('gapSizeChanged', float, float)***
 
 ## BeamInfo
+
 * get_beam_position(self): returns (float, float)
 * set_beam_position(self, hor_position, ver_position)
 * get_beam_info(self): returns dict {"size_x": float, "size_y": float, "shape": str}
