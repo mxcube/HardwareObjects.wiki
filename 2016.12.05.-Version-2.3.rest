@@ -139,11 +139,12 @@ Methods called from queue_entry.py
 ---
 MCA
 ---
-* read_raw_data(self, chmin=0, chmax=4095): 
+* read_raw_data(self, chmin=0, chmax=4095, save_data=False): 
   Read the raw data from chmin to chmax
      Keyword Args:
          - chmin (int): channel number, defaults to 0.
          - chmax (int): channel number, defaults to 4095.
+         - save_data (bool): save the data 
      Return:
          list: Raw data.
 
