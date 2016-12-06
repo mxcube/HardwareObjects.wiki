@@ -142,16 +142,16 @@ MCA
 * read_raw_data(self, chmin=0, chmax=4095, save_data=False): 
   Read the raw data from chmin to chmax.
      Args:
-        - chmin (int): channel number, defaults to 0.
-        - chmax (int): channel number, defaults to 4095.
-        - save_data (bool): save the data, defaults is False.
+        - chmin (int): channel number.
+        - chmax (int): channel number.
+        - save_data (bool): save the data.
      Return:
         list: Raw data.
 
 * read_roi_data(self, save_data=False): 
   Read the data for the currently used predefined ROI.
      Args:
-        - save_data (bool): save the data, defaults is False.
+        - save_data (bool): save the data.
      Return:
         list: Raw data for the predefined ROI channels.
 
@@ -160,8 +160,8 @@ MCA
      Args:
         - chmin (float): channel number or energy [keV]
         - chmax (float): channel number or energy [keV]
-        - calib (bool): use calibration, defaults is False
-        - save_data (bool): save the data, defaults is False.
+        - calib (bool): use calibration.
+        - save_data (bool): save the data.
      Return:
         numpy.array. x - channels or energy (if calib=True), y - data.
 
@@ -186,7 +186,7 @@ MCA
      Keyword Args:
         - element (str): element name as in periodic table
         - atomic_nb (int): element atomic number
-        - channel (int): output connector channel number (1-8)
+        - channel (int): output connector channel number.
      Return:
         None
      Raises:
@@ -194,18 +194,18 @@ MCA
 * def get_roi(self, **kwargs):
   Get ROI settings
      Keyword Args:
-        channel (int): output connector channel number (1-8)
+        channel (int): output connector channel number.
      Return:
         dict. ROI dictionary.
 * def clear_roi(self, **kwargs):
   Clear ROI settings
      Keyword Args:
-        channel (int): optional output connector channel number (1-8)
+        channel (int): optional output connector channel number.
      Return:
         None
 * def get_times(self):
-  Return a dictionary with the preset and elapsed real time [s], 
-  elapsed live time (if possible) [s] and the dead time [%].
+  Return a dictionary with the pre-set and elapsed real time [s], 
+  and if possible elapsed live time [s] and the dead time [%].
      Return:
         dict. Times dictionary.
      Raises:
@@ -231,7 +231,7 @@ MCA
      Return:
         None
 * def start_acq (self, cnt_time=None):
-  Start new acquisition. If cnt_time is not specified, counts for preset real time.
+  Start new acquisition. If cnt_time is not specified, counts for pre-set real time.
      Args:
         cnt_time (float, optional): count time [s]; 0 means to count indefinitely.
      Return:
