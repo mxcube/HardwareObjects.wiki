@@ -27,7 +27,9 @@ Energy
 * get_undulator_gaps(self): returns list with floats
 * ***self.emit("energyChanged", self.energy_value, self.wavelength_value)***
 
-## Resolution, ResolutionMockup
+----------------------------
+Resolution, ResolutionMockup
+----------------------------
 
 * set_resolution(self, float)
 * get_resolution(self, float)
@@ -35,13 +37,17 @@ Energy
 * abort(self)
 * ***self.emit("resolutionChanged", self.resolution_value)***
 
-## Transmission or Attenuators?
+----------------------------
+Transmission or Attenuators?
+----------------------------
 
 * get_transmission(self): returns float (0-100)
 * set_transmission(self, float):
 * ***self.emit("transmissionChanged", self.transmission_value)***
 
-## Detector
+--------
+Detector
+--------
 
 * get_distance(self): returns float
 * set_distance(self, float, wait=False)
@@ -54,7 +60,9 @@ Energy
 * ***self.emit("distanceChanged", self.distance_value)***
 * ***self.emit("roiModeChanged", self.roi_mode_value)***
 
-## Aperture
+--------
+Aperture
+--------
 
 * get_diameter_mm(self): return float
 * get_diameter_index(self): return int
@@ -69,7 +77,9 @@ Energy
 * ***self.emit('diameterChanged', self.diameter_index, self,diameter_size_mm)***
 * ***self.emit('positionChanged', self.position)***
 
-## Slits
+-----
+Slits
+-----
 
 * get_step_size(self): returns float
 * get_hor_gap_limits(self): returns (float, float)
@@ -80,7 +90,9 @@ Energy
 * stop(self)
 * ***self.emit('gapSizeChanged', float, float)***
 
-## BeamInfo
+--------
+BeamInfo
+--------
 
 * get_beam_position(self): returns (float, float)
 * set_beam_position(self, hor_position, ver_position)
