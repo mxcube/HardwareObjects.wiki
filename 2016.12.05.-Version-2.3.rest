@@ -139,7 +139,7 @@ Methods called from queue_entry.py
 ---
 MCA
 ---
-* read_raw_data(self, chmin, chmax): 
+* read_raw_data(self, chmin=0, chmax=4095): 
   Read the raw data from chmin to chmax
      Keyword Args:
          - chmin (int): channel number, defaults to 0.
@@ -152,7 +152,7 @@ MCA
      Return:
          list: Raw data for the predefined ROI channels.
 
-* read_data(self, chmin, chmax, calib): 
+* read_data(self, chmin, chmax, calib=False): 
   Read the data
         Keyword Args:
             - chmin (float): channel number or energy [keV]
