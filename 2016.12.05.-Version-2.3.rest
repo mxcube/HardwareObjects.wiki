@@ -188,6 +188,26 @@ MCA
            None
         Raises:
            KeyError
+* def get_roi(self, **kwargs):
+  Get ROI settings
+        Keyword Args:
+            channel (int): output connector channel number (1-8)
+        Return:
+            dict. ROI dictionary.
+* def clear_roi(self, **kwargs):
+  Clear ROI settings
+         Keyword Args:
+            channel (int): optional output connector channel number (1-8)
+         Return:
+            None
+* def get_times(self):
+  Return a dictionary with the preset and elapsed real time [s], 
+  elapsed live time (if possible) [s] and the dead time [%].
+        Return:
+            dict. Times dictionary.
+        Raises:
+            RuntimeError
+
 * ***self.emit("stateChanged", self.state)***
 
 
