@@ -112,16 +112,29 @@ Methods called from queue_entry:
 * stopCollect(self, owner)-> stop_collect exists, but should be changed in queue_entry
 * prepare_interleave(self, data_model, interleave_parameters)
 
-Signals
+Signals:
 
+* self.emit("collectReady", (False, ))
+* self.emit("collectConnected", (True,))
+* self.emit("collectStarted", (self.owner, 1))
+* self.emit("collectEnded", self.owner, failed_msg)
+* self.emit("collectOscillationStarted", (owner, None, None, None, self.current_dc_parameters, None))
+* self.emit("collectOscillationFailed", (owner, False, failed_msg, self.current_dc_parameters.get('collection_id'), 1))
+* self.emit("collectNumberOfFrames", number_images=0, exposure_time=0): do we need this?
+* self.emit("collectImageTaken", frame)
+* self.emit("progressInit", ("Data collection", 100))
+* self.emit("progressStop", ())
 
 ------------------
 AbstractEnergyScan
 ------------------
 
 Methods called from queue_entry.py
+
 * startEnergyScan(self, ) -> **rename to start_energy_scan**
 * doChooch(self, ) -> ** rename to do_chooch()**
+* get_scan_data(self): returns last scan data
+* cancelEnergyScan(self) -> maybe rename to **stop_energy_scan** ? Suggestion would be use stop_xx for all hwobj.
 
 ---
 MCA
