@@ -67,8 +67,8 @@ Aperture
 * get_diameter_mm(self): return float
 * get_diameter_index(self): return int
 * set_diameter_index(self, int)
-* set_diameter_size_mm(self, float) maybe set_diameter_size_str ?
-* get_diameter_size_list(self): returns list of floats, maybe return list of str?
+* set_diameter_size_mm(self, float) **maybe set_diameter_size_str ?**
+* get_diameter_size_list(self): returns list of floats, **maybe return list of str?**
 * set_int(self)
 * set_out(self)
 * set_position(self, str)
@@ -109,7 +109,7 @@ Methods called from queue_entry:
 * set_helical_pos(self, motor_pos)
 * setMeshScanParameters(self, num_lines, num_images_per_line, mesh_range): mesh_range is list with two floats describing horizontal and vertical size of the grid. **Should be changed to set_mesh_parameters**
 * collect(self,owner, dc_parameters_list)
-* stopCollect(self, owner)-> stop_collect exists, but should be changed in queue_entry
+* stopCollect(self, owner)-> **stop_collect exists, but should be changed in queue_entry**
 * prepare_interleave(self, data_model, interleave_parameters)
 
 Signals:
@@ -120,7 +120,7 @@ Signals:
 * self.emit("collectEnded", self.owner, failed_msg)
 * self.emit("collectOscillationStarted", (owner, None, None, None, self.current_dc_parameters, None))
 * self.emit("collectOscillationFailed", (owner, False, failed_msg, self.current_dc_parameters.get('collection_id'), 1))
-* self.emit("collectNumberOfFrames", number_images=0, exposure_time=0): do we need this?
+* self.emit("collectNumberOfFrames", number_images=0, exposure_time=0): **do we need this?**
 * self.emit("collectImageTaken", frame)
 * self.emit("progressInit", ("Data collection", 100))
 * self.emit("progressStop", ())
