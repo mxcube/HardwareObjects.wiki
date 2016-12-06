@@ -112,6 +112,17 @@ Methods called from queue_entry:
 * stopCollect(self, owner)-> stop_collect exists, but should be changed in queue_entry
 * prepare_interleave(self, data_model, interleave_parameters)
 
+Signals
+
+
+------------------
+AbstractEnergyScan
+------------------
+
+Methods called from queue_entry.py
+* startEnergyScan(self, ) -> **rename to start_energy_scan**
+* doChooch(self, ) -> ** rename to do_chooch()**
+
 ---
 MCA
 ---
