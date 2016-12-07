@@ -1,6 +1,6 @@
-=========================
-Changes to be done in 2.3
-=========================
+===========================
+Actions towards version 2.3
+===========================
 
 -------------------------
 HardwareObject, Equipment
@@ -26,6 +26,7 @@ Aperture
 --------
 
 Create methods:
+
 * set_diameter_size_mm(self, float) **maybe set_diameter_size_str ?**
 * rename gget_diameter_size() -> et_diameter_size_mm()
 * get_diameter_size_list(self): returns list of floats, **maybe return list of str?**
@@ -38,6 +39,7 @@ Slits
 -----
 
 Rename existing and create new methods:
+
 * get_step_size(self): returns float
 * get_hor_gap_limits(self): returns (float, float)
 * get_ver_gap_limits(self): returns (float, float)
