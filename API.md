@@ -3,15 +3,28 @@ API
 ===========
 
 
-[HardwareObject, Equipment](#head_hwobj)
-[HardwareObject, Equipment](#head_hwobj)
-[HardwareObject, Equipment](#head_hwobj)
-[HardwareObject, Equipment](#head_hwobj)
-[HardwareObject, Equipment](#head_hwobj)
-[HardwareObject, Equipment](#head_hwobj)
-[HardwareObject, Equipment](#head_hwobj)
-[HardwareObject, Equipment](#head_hwobj)
-[HardwareObject, Equipment](#head_hwobj)
+* [HardwareObject, Equipment](#head_hwobj)
+* [AbstractCollect](#head_AbstractCollect)
+* [AbstractDataAnalysis](#head_AbstractDataAnalysis)
+* [AbstractDetector](#head_AbstractDetector)
+* [AbstractEnergySan](#head_AbstractEnergySan)
+* [AbstractMCA](#head_AbstractMCA)
+* [AbstractMotor](#head_AbstractMotor)
+* [AbstractMultiCollect](#head_AbstractMultiCollect)
+* [AbstractXRFSpectrum](#head_AbstractXRFSpectrum)
+* [Aperture](#head_Aperture)
+* [BeamInfo](#head_BeamInfo)
+* [Energy](#head_Energy)
+* [GenericDiffractometer](#head_GenericDiffractometer)
+* [GenericSampleChanger](#head_GenericSampleChanger)
+* [ISPyBClient](#head_ISPyBClient)
+* [MachineInfo](#head_MachineInfo)
+* [MicrodiffLight](#head_MicrodiffLight)
+* [MicrodiffMotor](#head_MicrodiffMotor)
+* [MicrodiffZoom](#head_MicrodiffZoom)
+* [Resolution](#head_Resolution)
+* [Slits](#head_Slits)
+* [Transmission](#head_Transmission)
 
 ### <a name="head_hwobj"></a>HardwareObject, Equipment
 
@@ -21,109 +34,7 @@ API
 * getState(self)
 * ***self.emit("stateChanged", self.state)***
 
-------
-Energy
-------
-
-* get_current_energy(self): returns float
-* get_current_wavelength(self): returns float
-* get_energy_limits(self): returns (float, float), or (None, None)
-* get_wavelength_limits(self): returns (float, float) or (None, None)
-* move_energy(self, value, wait=False)
-* move_wavelength(self, value, wait=False)
-* abort(self)
-* can_move_energy(self): returns bool.
-* get_undulator_gaps(self): returns list with floats
-* ***self.emit("energyChanged", self.energy_value, self.wavelength_value)***
-
-----------------------------
-Resolution, ResolutionMockup
-----------------------------
-
-* set_resolution(self, float)
-* get_resolution(self, float)
-* get_resolution_limits(self): returns (float, float)
-* abort(self)
-* ***self.emit("resolutionChanged", self.resolution_value)***
-
-----------------------------
-Transmission or Attenuators?
-----------------------------
-
-* get_transmission(self): returns float (0-100)
-* set_transmission(self, float):
-* ***self.emit("transmissionChanged", self.transmission_value)***
-
-### <a name="head1234"></a>A Heading in this SO entry!
-
---------
-Detector
---------
-
-* get_distance(self): returns float
-* set_distance(self, float, wait=False)
-* get_distance_limits(self): returns (float, float)
-* get_exp_time_limits(self): returns (float, float)
-* set_roi_mode(self, int)
-* get_roi_mode(self): returns int
-* get_roi_modes(self): return list of str
-* get_beam_centre(self): return (float, float)
-* ***self.emit("distanceChanged", self.distance_value)***
-* ***self.emit("roiModeChanged", self.roi_mode_value)***
-
---------
-Aperture
---------
-
-* get_diameter_mm(self): return float
-* get_diameter_index(self): return int
-* set_diameter_index(self, int)
-* set_diameter_size_mm(self, float)
-* get_diameter_size_list(self)
-* set_int(self)
-* set_out(self)
-* set_position(self, str)
-* get_position(self): returns str (in ,out, beam)
-* get_position_list(self)
-* ***self.emit('diameterChanged', self.diameter_index, self,diameter_size_mm)***
-* ***self.emit('positionChanged', self.position)***
-
------
-Slits
------
-
-* get_step_size(self): returns float
-* get_hor_gap_limits(self): returns (float, float)
-* get_ver_gap_limits(self): returns (float, float)
-* get_gaps_mm(self): returns (float, float), hor and ver
-* set_gaps_mm(self, hor_gap=None, ver_gap=None)
-* get_gaps_limits_mm(self): returns (float, float)
-* stop(self)
-* ***self.emit('gapSizeChanged', float, float)***
-
---------
-BeamInfo
---------
-
-* get_beam_position(self): returns (float, float)
-* set_beam_position(self, hor_position, ver_position)
-* get_beam_info(self): returns dict {"size_x": float, "size_y": float, "shape": str}
-* set_slits_gap(self, hor_gap=None, ver_gap=None)
-
----------------
-AbstractCollect
----------------
-
-```python
-def set_beamline_configuration(self, **configuration_parameters):
-        """Sets beamline configuration
-        :param configuration_parameters: dict with config param.
-        :type configuration_parameters: dict
-        """
-```
-
-
-Signals:
+### <a name="head_AbstractCollect"></a>AbstractCollect
 
 * self.emit("collectReady", (False, ))
 * self.emit("collectConnected", (True,))
@@ -136,20 +47,26 @@ Signals:
 * self.emit("progressInit", ("Data collection", 100))
 * self.emit("progressStop", ())
 
-------------------
-AbstractEnergyScan
-------------------
+### <a name="head_AbstractDataAnalysis"></a>AbstractDataAnalysis
 
-Methods called from queue_entry.py
+### <a name="head_AbstractDetector"></a>AbstractDetector
 
-* startEnergyScan(self, ) ->
-* doChooch(self, )
-* get_scan_data(self): returns last scan data
-* cancelEnergyScan(self)
+* get_distance(self): returns float
+* set_distance(self, float, wait=False)
+* get_distance_limits(self): returns (float, float)
+* get_exp_time_limits(self): returns (float, float)
+* set_roi_mode(self, int)
+* get_roi_mode(self): returns int
+* get_roi_modes(self): return list of str
+* get_beam_centre(self): return (float, float)
+* ***self.emit("distanceChanged", self.distance_value)***
+* ***self.emit("roiModeChanged", self.roi_mode_value)***
 
----
-MCA
----
+### <a name="head_AbstractEnergySan"></a>AbstractEnergySan
+
+### <a name="head_AbstractMCA"></a>AbstractMCA
+
+
 * read_raw_data(self, chmin=0, chmax=4095, save_data=False): 
   Read the raw data from chmin to chmax.
      Args:
@@ -256,6 +173,82 @@ MCA
      Return:
         None
 
+### <a name="head_AbstractMotor"></a>AbstractMotor
 
+### <a name="head_AbstractMultiCollect"></a>AbstractMultiCollect
 
-To be continued...
+### <a name="head_AbstractXRFSpectrum"></a>AbstractXRFSpectrum
+
+### <a name="head_Aperture"></a>Aperture
+
+* get_diameter_mm(self): return float
+* get_diameter_index(self): return int
+* set_diameter_index(self, int)
+* set_diameter_size_mm(self, float)
+* get_diameter_size_list(self)
+* set_int(self)
+* set_out(self)
+* set_position(self, str)
+* get_position(self): returns str (in ,out, beam)
+* get_position_list(self)
+* ***self.emit('diameterChanged', self.diameter_index, self,diameter_size_mm)***
+* ***self.emit('positionChanged', self.position)***
+
+### <a name="head_BeamInfo"></a>BeamInfo
+
+* get_beam_position(self): returns (float, float)
+* set_beam_position(self, hor_position, ver_position)
+* get_beam_info(self): returns dict {"size_x": float, "size_y": float, "shape": str}
+* set_slits_gap(self, hor_gap=None, ver_gap=None)
+
+### <a name="head_Energy"></a>Energy
+
+* get_current_energy(self): returns float
+* get_current_wavelength(self): returns float
+* get_energy_limits(self): returns (float, float), or (None, None)
+* get_wavelength_limits(self): returns (float, float) or (None, None)
+* move_energy(self, value, wait=False)
+* move_wavelength(self, value, wait=False)
+* abort(self)
+* can_move_energy(self): returns bool.
+* get_undulator_gaps(self): returns list with floats
+* ***self.emit("energyChanged", self.energy_value, self.wavelength_value)***
+
+### <a name="head_GenericDiffractometer"></a>GenericDiffractometer
+
+### <a name="head_GenericSampleChanger"></a>GenericSampleChanger
+
+### <a name="head_ISPyBClient"></a>ISPyBClient
+
+### <a name="head_MachineInfo"></a>MachineInfo
+
+### <a name="head_MicrodiffLight"></a>MicrodiffLight
+
+### <a name="head_MicrodiffMotor"></a>MicrodiffMotor
+
+### <a name="head_MicrodiffZoom"></a>MicrodiffZoom
+
+### <a name="head_Resolution"></a>Resolution
+
+* set_resolution(self, float)
+* get_resolution(self, float)
+* get_resolution_limits(self): returns (float, float)
+* abort(self)
+* ***self.emit("resolutionChanged", self.resolution_value)***
+
+### <a name="head_Slits"></a>Slits
+
+* get_step_size(self): returns float
+* get_hor_gap_limits(self): returns (float, float)
+* get_ver_gap_limits(self): returns (float, float)
+* get_gaps_mm(self): returns (float, float), hor and ver
+* set_gaps_mm(self, hor_gap=None, ver_gap=None)
+* get_gaps_limits_mm(self): returns (float, float)
+* stop(self)
+* ***self.emit('gapSizeChanged', float, float)***
+
+### <a name="head_Transmission"></a>Transmission
+
+* get_transmission(self): returns float (0-100)
+* set_transmission(self, float):
+* ***self.emit("transmissionChanged", self.transmission_value)***
