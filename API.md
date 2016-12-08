@@ -3,9 +3,18 @@ API
 ===========
 
 
--------------------------
-HardwareObject, Equipment
--------------------------
+[HardwareObject, Equipment](#head_hwobj)
+[HardwareObject, Equipment](#head_hwobj)
+[HardwareObject, Equipment](#head_hwobj)
+[HardwareObject, Equipment](#head_hwobj)
+[HardwareObject, Equipment](#head_hwobj)
+[HardwareObject, Equipment](#head_hwobj)
+[HardwareObject, Equipment](#head_hwobj)
+[HardwareObject, Equipment](#head_hwobj)
+[HardwareObject, Equipment](#head_hwobj)
+
+### <a name="head_hwobj"></a>HardwareObject, Equipment
+
 * update_value(self): Re-emits all available signals. Method called from bricks to ensure gui update
 * isReady(self)
 * isConnected(self)
@@ -44,6 +53,8 @@ Transmission or Attenuators?
 * get_transmission(self): returns float (0-100)
 * set_transmission(self, float):
 * ***self.emit("transmissionChanged", self.transmission_value)***
+
+### <a name="head1234"></a>A Heading in this SO entry!
 
 --------
 Detector
@@ -103,14 +114,14 @@ BeamInfo
 AbstractCollect
 ---------------
 
-Methods called from queue_entry:
+```python
+def set_beamline_configuration(self, **configuration_parameters):
+        """Sets beamline configuration
+        :param configuration_parameters: dict with config param.
+        :type configuration_parameters: dict
+        """
+```
 
-* set_helical(self, bool): sets helical dc
-* set_helical_pos(self, motor_pos)
-* setMeshScanParameters(self, num_lines, num_images_per_line, mesh_range): mesh_range is list with two floats describing horizontal and vertical size of the grid
-* collect(self,owner, dc_parameters_list)
-* stopCollect(self, owner)
-* prepare_interleave(self, data_model, interleave_parameters)
 
 Signals:
 
